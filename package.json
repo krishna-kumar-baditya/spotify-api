@@ -1,0 +1,29 @@
+{
+  "name": "spotify",
+  "version": "1.0.0",
+  "description": "Fetching spotify api endpoints",
+  "keywords": [
+    "spotify-api"
+  ],
+  "homepage": "https://github.com/krishna-kumar-baditya/spotify-api#readme",
+  "bugs": {
+    "url": "https://github.com/krishna-kumar-baditya/spotify-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/krishna-kumar-baditya/spotify-api.git"
+  },
+  "license": "ISC",
+  "author": "krishna kumar baditya",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10",
+    "spotify-web-api-node": "^5.0.2"
+  }
+}
